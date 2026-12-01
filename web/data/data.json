@@ -1,0 +1,1122 @@
+[
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 114.7,
+    "seuil": 120.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "valeur": 39.5,
+    "seuil": 50.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "valeur": 25.5,
+    "seuil": 100.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 89.0,
+    "seuil": 110.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "valeur": 53.2,
+    "seuil": 80.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "valeur": 26.8,
+    "seuil": 110.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 192.9,
+    "seuil": 180.0,
+    "date": "2025-08-18",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "valeur": 66.1,
+    "seuil": 60.0,
+    "date": "2025-08-18",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "valeur": 29.4,
+    "seuil": 120.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "valeur": 137.3,
+    "seuil": 150.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 107.8,
+    "seuil": 90.0,
+    "date": "2025-08-18",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "valeur": 40.2,
+    "seuil": 140.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 66.0,
+    "seuil": 80.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "valeur": 23.1,
+    "seuil": 40.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "valeur": 15.2,
+    "seuil": 70.0,
+    "date": "2025-08-18",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 119.2,
+    "seuil": 120.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "valeur": 41.2,
+    "seuil": 50.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "valeur": 21.0,
+    "seuil": 100.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 91.7,
+    "seuil": 110.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "valeur": 55.1,
+    "seuil": 80.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "valeur": 25.1,
+    "seuil": 110.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 197.6,
+    "seuil": 180.0,
+    "date": "2025-08-25",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "valeur": 68.2,
+    "seuil": 60.0,
+    "date": "2025-08-25",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "valeur": 31.0,
+    "seuil": 120.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "valeur": 141.8,
+    "seuil": 150.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 110.5,
+    "seuil": 90.0,
+    "date": "2025-08-25",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "valeur": 36.8,
+    "seuil": 140.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 67.8,
+    "seuil": 80.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "valeur": 23.9,
+    "seuil": 40.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "valeur": 16.8,
+    "seuil": 70.0,
+    "date": "2025-08-25",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 167.5,
+    "seuil": 120.0,
+    "date": "2025-09-15",
+    "alerte": true
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "valeur": 50.3,
+    "seuil": 50.0,
+    "date": "2025-09-15",
+    "alerte": true
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "valeur": 96.4,
+    "seuil": 100.0,
+    "date": "2025-09-15",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 104.1,
+    "seuil": 110.0,
+    "date": "2025-09-15",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "valeur": 64.4,
+    "seuil": 80.0,
+    "date": "2025-09-15",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "valeur": 118.5,
+    "seuil": 110.0,
+    "date": "2025-09-15",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 227.4,
+    "seuil": 180.0,
+    "date": "2025-09-15",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "valeur": 71.2,
+    "seuil": 60.0,
+    "date": "2025-09-15",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "valeur": 104.0,
+    "seuil": 120.0,
+    "date": "2025-09-15",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "valeur": 164.5,
+    "seuil": 150.0,
+    "date": "2025-09-15",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 117.1,
+    "seuil": 90.0,
+    "date": "2025-09-15",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "valeur": 168.5,
+    "seuil": 140.0,
+    "date": "2025-09-15",
+    "alerte": true
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 89.7,
+    "seuil": 80.0,
+    "date": "2025-09-15",
+    "alerte": true
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "valeur": 29.9,
+    "seuil": 40.0,
+    "date": "2025-09-15",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "valeur": 61.0,
+    "seuil": 70.0,
+    "date": "2025-09-15",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 158.6,
+    "seuil": 120.0,
+    "date": "2025-09-22",
+    "alerte": true
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "valeur": 47.1,
+    "seuil": 50.0,
+    "date": "2025-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "valeur": 92.0,
+    "seuil": 100.0,
+    "date": "2025-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 100.3,
+    "seuil": 110.0,
+    "date": "2025-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "valeur": 60.3,
+    "seuil": 80.0,
+    "date": "2025-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "valeur": 112.3,
+    "seuil": 110.0,
+    "date": "2025-09-22",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 217.6,
+    "seuil": 180.0,
+    "date": "2025-09-22",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "valeur": 75.4,
+    "seuil": 60.0,
+    "date": "2025-09-22",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "valeur": 99.6,
+    "seuil": 120.0,
+    "date": "2025-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "valeur": 157.3,
+    "seuil": 150.0,
+    "date": "2025-09-22",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 113.9,
+    "seuil": 90.0,
+    "date": "2025-09-22",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "valeur": 158.9,
+    "seuil": 140.0,
+    "date": "2025-09-22",
+    "alerte": true
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 86.1,
+    "seuil": 80.0,
+    "date": "2025-09-22",
+    "alerte": true
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "valeur": 27.0,
+    "seuil": 40.0,
+    "date": "2025-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "valeur": 58.6,
+    "seuil": 70.0,
+    "date": "2025-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 102.3,
+    "seuil": 120.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "valeur": 34.6,
+    "seuil": 50.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "valeur": 22.0,
+    "seuil": 100.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 93.3,
+    "seuil": 110.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "valeur": 47.0,
+    "seuil": 80.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "valeur": 30.4,
+    "seuil": 110.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 175.1,
+    "seuil": 180.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "valeur": 77.5,
+    "seuil": 60.0,
+    "date": "2026-08-17",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "valeur": 25.0,
+    "seuil": 120.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "valeur": 125.1,
+    "seuil": 150.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 97.8,
+    "seuil": 90.0,
+    "date": "2026-08-17",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "valeur": 35.6,
+    "seuil": 140.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 58.7,
+    "seuil": 80.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "valeur": 19.3,
+    "seuil": 40.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "valeur": 12.5,
+    "seuil": 70.0,
+    "date": "2026-08-17",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 108.4,
+    "seuil": 120.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "valeur": 36.7,
+    "seuil": 50.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "valeur": 11.2,
+    "seuil": 100.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 96.9,
+    "seuil": 110.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "valeur": 49.0,
+    "seuil": 80.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "valeur": 17.0,
+    "seuil": 110.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 182.1,
+    "seuil": 180.0,
+    "date": "2026-08-24",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "valeur": 81.6,
+    "seuil": 60.0,
+    "date": "2026-08-24",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "valeur": 16.3,
+    "seuil": 120.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "valeur": 132.0,
+    "seuil": 150.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 103.2,
+    "seuil": 90.0,
+    "date": "2026-08-24",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "valeur": 19.0,
+    "seuil": 140.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 62.4,
+    "seuil": 80.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "valeur": 20.0,
+    "seuil": 40.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "valeur": 8.5,
+    "seuil": 70.0,
+    "date": "2026-08-24",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 161.5,
+    "seuil": 120.0,
+    "date": "2026-09-20",
+    "alerte": true
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "valeur": 42.7,
+    "seuil": 50.0,
+    "date": "2026-09-20",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "valeur": 53.8,
+    "seuil": 100.0,
+    "date": "2026-09-20",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 100.7,
+    "seuil": 110.0,
+    "date": "2026-09-20",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "valeur": 54.9,
+    "seuil": 80.0,
+    "date": "2026-09-20",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "valeur": 79.2,
+    "seuil": 110.0,
+    "date": "2026-09-21",
+    "alerte": false
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 223.3,
+    "seuil": 180.0,
+    "date": "2026-09-21",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "valeur": 88.2,
+    "seuil": 60.0,
+    "date": "2026-09-21",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "valeur": 57.8,
+    "seuil": 120.0,
+    "date": "2026-09-21",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "valeur": 148.4,
+    "seuil": 150.0,
+    "date": "2026-09-21",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 120.3,
+    "seuil": 90.0,
+    "date": "2026-09-22",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "valeur": 97.3,
+    "seuil": 140.0,
+    "date": "2026-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 64.1,
+    "seuil": 80.0,
+    "date": "2026-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "valeur": 24.4,
+    "seuil": 40.0,
+    "date": "2026-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "valeur": 33.4,
+    "seuil": 70.0,
+    "date": "2026-09-22",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 125.1,
+    "seuil": 120.0,
+    "date": "2026-09-23",
+    "alerte": true
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 133.3,
+    "seuil": 110.0,
+    "date": "2026-09-23",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 185.5,
+    "seuil": 180.0,
+    "date": "2026-09-23",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 103.7,
+    "seuil": 90.0,
+    "date": "2026-09-23",
+    "alerte": true
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 97.8,
+    "seuil": 80.0,
+    "date": "2026-09-23",
+    "alerte": true
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 134.0,
+    "seuil": 120.0,
+    "date": "2026-09-26",
+    "alerte": true
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "valeur": 44.2,
+    "seuil": 50.0,
+    "date": "2026-09-26",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "valeur": 55.3,
+    "seuil": 100.0,
+    "date": "2026-09-26",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 125.7,
+    "seuil": 110.0,
+    "date": "2026-09-26",
+    "alerte": true
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "valeur": 56.2,
+    "seuil": 80.0,
+    "date": "2026-09-26",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "valeur": 75.7,
+    "seuil": 110.0,
+    "date": "2026-09-26",
+    "alerte": false
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 193.3,
+    "seuil": 180.0,
+    "date": "2026-09-26",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "valeur": 91.3,
+    "seuil": 60.0,
+    "date": "2026-09-26",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "valeur": 59.7,
+    "seuil": 120.0,
+    "date": "2026-09-26",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "valeur": 144.7,
+    "seuil": 150.0,
+    "date": "2026-09-26",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 101.5,
+    "seuil": 90.0,
+    "date": "2026-09-26",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "valeur": 92.6,
+    "seuil": 140.0,
+    "date": "2026-09-26",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 83.2,
+    "seuil": 80.0,
+    "date": "2026-09-26",
+    "alerte": true
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "valeur": 23.7,
+    "seuil": 40.0,
+    "date": "2026-09-26",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "valeur": 35.0,
+    "seuil": 70.0,
+    "date": "2026-09-26",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "valeur": 129.1,
+    "seuil": 120.0,
+    "date": "2026-09-29",
+    "alerte": true
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "valeur": 45.8,
+    "seuil": 50.0,
+    "date": "2026-09-29",
+    "alerte": false
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "valeur": 57.3,
+    "seuil": 100.0,
+    "date": "2026-09-29",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "valeur": 129.7,
+    "seuil": 110.0,
+    "date": "2026-09-29",
+    "alerte": true
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "valeur": 54.7,
+    "seuil": 80.0,
+    "date": "2026-09-29",
+    "alerte": false
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "valeur": 72.8,
+    "seuil": 110.0,
+    "date": "2026-09-29",
+    "alerte": false
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "valeur": 200.2,
+    "seuil": 180.0,
+    "date": "2026-09-29",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "valeur": 94.5,
+    "seuil": 60.0,
+    "date": "2026-09-29",
+    "alerte": true
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "valeur": 61.7,
+    "seuil": 120.0,
+    "date": "2026-09-29",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "valeur": 138.9,
+    "seuil": 150.0,
+    "date": "2026-09-29",
+    "alerte": false
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "valeur": 99.9,
+    "seuil": 90.0,
+    "date": "2026-09-29",
+    "alerte": true
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "valeur": 89.7,
+    "seuil": 140.0,
+    "date": "2026-09-29",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "valeur": 78.7,
+    "seuil": 80.0,
+    "date": "2026-09-29",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "valeur": 22.9,
+    "seuil": 40.0,
+    "date": "2026-09-29",
+    "alerte": false
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "valeur": 36.5,
+    "seuil": 70.0,
+    "date": "2026-09-29",
+    "alerte": false
+  }
+]

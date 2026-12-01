@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Tous les chemins (css/, js/, data/, pages/) partent de la racine de web/ -->
+  <base href="../">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCampus — Bâtiments</title>
+  <meta name="description" content="État de chaque bâtiment du campus, ressource par ressource.">
+  <!-- Avant l'affichage : écran de chargement une seule fois par session, menu replié mémorisé -->
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      if (sessionStorage.getItem("ecocampus-intro")) document.documentElement.classList.add("no-intro");
+      else document.documentElement.classList.add("loading");
+      if (localStorage.getItem("ecocampus-sidebar") === "1") document.documentElement.classList.add("sb-collapsed");
+    } catch (e) { document.documentElement.classList.add("loading"); }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=24">
+  <!-- Chart.js via CDN (version figée) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <!-- Point d'entrée JavaScript (modules ES, voir js/main.js) -->
+  <script type="module" src="js/main.js?v=24"></script>
+</head>
+<body>
+  <!-- ═══ Preloader ═══ -->
+  <div class="pl" id="preloader" role="status" aria-live="polite">
+    <div class="pl__text">
+      <span class="pl__left">
+        <span class="pl__word w1"><span>ECO</span></span>
+      </span>
+      <span class="pl__logo">
+        <span class="pl__logo-inner">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M10.22 1.646a4.2 4.2 0 0 1 3.56 0c2.176 1.017 3.914 2.92 5.104 5.112c1.192 2.194 1.866 4.734 1.866 7.099c0 4.899-3.905 8.893-8.75 8.893s-8.75-3.994-8.75-8.893c0-2.365.674-4.905 1.866-7.099c1.19-2.191 2.928-4.095 5.104-5.112m1.03 1.21a3 3 0 0 0-.395.149c-1.809.845-3.339 2.476-4.421 4.469c-1.081 1.99-1.684 4.286-1.684 6.383c0 3.836 2.858 6.971 6.5 7.354zm1.5 0V7.19l2.628-2.628a8.4 8.4 0 0 0-2.233-1.556a3 3 0 0 0-.395-.149m3.636 2.818L12.75 9.311v3.378l4.954-4.954l-.138-.261a12.7 12.7 0 0 0-1.18-1.8m1.972 3.529L12.75 14.81v2.878l6.22-6.22l.047.049a14 14 0 0 0-.66-2.315m.88 4.12l-6.488 6.488v1.4c3.642-.383 6.5-3.518 6.5-7.354q0-.265-.013-.534" clip-rule="evenodd"/></svg>
+        </span>
+      </span>
+      <span class="pl__right">
+        <span class="pl__word w2"><span>CAMPUS</span></span>
+      </span>
+    </div>
+    <span class="pl__tagline">FOLK VALLEY · DSI21</span>
+  </div>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===== Fond animé « Live » (ciel de jour / nuit étoilée), activé par le bouton Live ===== -->
+  <div class="live-bg" id="live-bg" aria-hidden="true">
+    <div class="live-sun"></div>
+    <div class="live-aurora"><span></span><span></span><span></span></div>
+    <div class="live-clouds">
+      <span class="cloud" style="--w:34vw;--y:6%;--o:.85;--b:14px;--t:56s;--dl:-8s"></span>
+      <span class="cloud" style="--w:22vw;--y:24%;--o:.7;--b:6px;--t:44s;--dl:-28s"></span>
+      <span class="cloud" style="--w:46vw;--y:40%;--o:.55;--b:28px;--t:76s;--dl:-48s"></span>
+      <span class="cloud" style="--w:16vw;--y:14%;--o:.9;--b:3px;--t:38s;--dl:-18s"></span>
+      <span class="cloud" style="--w:28vw;--y:58%;--o:.5;--b:20px;--t:64s;--dl:-4s"></span>
+      <span class="cloud" style="--w:38vw;--y:30%;--o:.6;--b:36px;--t:84s;--dl:-64s"></span>
+    </div>
+    <canvas id="live-canvas"></canvas>
+    <svg class="live-hills" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <symbol id="live-pin" viewBox="-20 -60 40 60" overflow="visible">
+          <path d="M0 -60 L11 -40 L6 -40 L16 -22 L9 -22 L20 -4 L-20 -4 L-9 -22 L-16 -22 L-6 -40 L-11 -40 Z"/>
+        </symbol>
+      </defs>
+      <path class="hill h1" d="M0 150 Q180 80 380 120 T760 100 T1140 120 T1440 90 V260 H0Z"/>
+      <g class="live-turbine" transform="translate(330 124) scale(.7)">
+        <path d="M-3.5 0 L3.5 0 L1.5 -120 L-1.5 -120 Z"/>
+        <g transform="translate(0 -120)">
+          <g class="live-blades" style="--t:7s"><circle r="46" fill="none"/><path d="M-2.5 0 Q-4 -22 0 -46 Q3.5 -22 2.5 0 Z"/><path d="M-2.5 0 Q-4 -22 0 -46 Q3.5 -22 2.5 0 Z" transform="rotate(120)"/><path d="M-2.5 0 Q-4 -22 0 -46 Q3.5 -22 2.5 0 Z" transform="rotate(240)"/></g>
+          <circle class="live-light" cy="-1" r="3.2" style="--d:0s"/>
+        </g>
+      </g>
+      <g class="live-turbine" transform="translate(1060 116) scale(.9)">
+        <path d="M-3.5 0 L3.5 0 L1.5 -120 L-1.5 -120 Z"/>
+        <g transform="translate(0 -120)">
+          <g class="live-blades" style="--t:9s"><circle r="46" fill="none"/><path d="M-2.5 0 Q-4 -22 0 -46 Q3.5 -22 2.5 0 Z"/><path d="M-2.5 0 Q-4 -22 0 -46 Q3.5 -22 2.5 0 Z" transform="rotate(120)"/><path d="M-2.5 0 Q-4 -22 0 -46 Q3.5 -22 2.5 0 Z" transform="rotate(240)"/></g>
+          <circle class="live-light" cy="-1" r="3.2" style="--d:.8s"/>
+        </g>
+      </g>
+      <g class="live-turbine" transform="translate(1260 104) scale(.6)">
+        <path d="M-3.5 0 L3.5 0 L1.5 -120 L-1.5 -120 Z"/>
+        <g transform="translate(0 -120)">
+          <g class="live-blades" style="--t:8s"><circle r="46" fill="none"/><path d="M-2.5 0 Q-4 -22 0 -46 Q3.5 -22 2.5 0 Z"/><path d="M-2.5 0 Q-4 -22 0 -46 Q3.5 -22 2.5 0 Z" transform="rotate(120)"/><path d="M-2.5 0 Q-4 -22 0 -46 Q3.5 -22 2.5 0 Z" transform="rotate(240)"/></g>
+          <circle class="live-light" cy="-1" r="3.2" style="--d:1.5s"/>
+        </g>
+      </g>
+      <path class="hill h2" d="M0 190 Q240 130 520 170 T1000 160 T1440 150 V260 H0Z"/>
+      <g class="live-trees">
+        <use href="#live-pin" x="-20" y="-60" width="40" height="60" transform="translate(120 205) scale(1.1)"/>
+        <use href="#live-pin" x="-20" y="-60" width="40" height="60" transform="translate(160 210) scale(.8)"/>
+        <use href="#live-pin" x="-20" y="-60" width="40" height="60" transform="translate(690 205) scale(1.2)"/>
+        <use href="#live-pin" x="-20" y="-60" width="40" height="60" transform="translate(735 212) scale(.85)"/>
+        <use href="#live-pin" x="-20" y="-60" width="40" height="60" transform="translate(1340 200) scale(1.15)"/>
+        <use href="#live-pin" x="-20" y="-60" width="40" height="60" transform="translate(1385 206) scale(.8)"/>
+      </g>
+      <path class="hill h3" d="M0 225 Q300 190 620 215 T1180 205 T1440 210 V260 H0Z"/>
+    </svg>
+  </div>
+
+  <div class="app">
+    <!-- ===== Barre latérale : navigation ===== -->
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M10.22 1.646a4.2 4.2 0 0 1 3.56 0c2.176 1.017 3.914 2.92 5.104 5.112c1.192 2.194 1.866 4.734 1.866 7.099c0 4.899-3.905 8.893-8.75 8.893s-8.75-3.994-8.75-8.893c0-2.365.674-4.905 1.866-7.099c1.19-2.191 2.928-4.095 5.104-5.112m1.03 1.21a3 3 0 0 0-.395.149c-1.809.845-3.339 2.476-4.421 4.469c-1.081 1.99-1.684 4.286-1.684 6.383c0 3.836 2.858 6.971 6.5 7.354zm1.5 0V7.19l2.628-2.628a8.4 8.4 0 0 0-2.233-1.556a3 3 0 0 0-.395-.149m3.636 2.818L12.75 9.311v3.378l4.954-4.954l-.138-.261a12.7 12.7 0 0 0-1.18-1.8m1.972 3.529L12.75 14.81v2.878l6.22-6.22l.047.049a14 14 0 0 0-.66-2.315m.88 4.12l-6.488 6.488v1.4c3.642-.383 6.5-3.518 6.5-7.354q0-.265-.013-.534" clip-rule="evenodd"/></svg>
+        </span>
+        <span class="brand-text">Eco<b>Campus</b></span>
+      </div>
+      <button class="collapse-btn" id="btn-collapse" type="button" aria-label="Réduire le menu" aria-expanded="true" title="Réduire le menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15.333 20.333L7 12l8.333-8.333"/></svg>
+      </button>
+
+      <!-- Menu : un lien par page (la page active est surlignée) -->
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5" d="M5 10h2q3 0 3-3V5q0-3-3-3H5Q2 2 2 5v2q0 3 3 3m12 0h2q3 0 3-3V5q0-3-3-3h-2q-3 0-3 3v2q0 3 3 3m0 12h2q3 0 3-3v-2q0-3-3-3h-2q-3 0-3 3v2q0 3 3 3M5 22h2q3 0 3-3v-2q0-3-3-3H5q-3 0-3 3v2q0 3 3 3"/></svg>
+          <span class="nav-label">Tableau de bord</span>
+        </a>
+        <a href="pages/consommation.html" class="nav-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path d="M2.75 2a.75.75 0 0 0-1.5 0v16.5a4.25 4.25 0 0 0 4.25 4.25H22a.75.75 0 0 0 0-1.5H5.5a2.75 2.75 0 0 1-2.75-2.75z"/><path d="M21.53 8.53a.75.75 0 0 0-1.06-1.06l-4.97 4.97l-3.47-3.47a.75.75 0 0 0-1.06 0l-5.5 5.5a.75.75 0 1 0 1.06 1.06l4.97-4.97l3.47 3.47a.75.75 0 0 0 1.06 0z"/></g></svg>
+          <span class="nav-label">Consommation</span>
+        </a>
+        <a href="pages/alertes.html" class="nav-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path d="M12 7.25a.75.75 0 0 1 .75.75v5a.75.75 0 0 1-1.5 0V8a.75.75 0 0 1 .75-.75M12 17a1 1 0 1 0 0-2a1 1 0 0 0 0 2"/><path fill-rule="evenodd" d="M8.294 4.476C9.366 3.115 10.502 2.25 12 2.25s2.634.865 3.706 2.226c1.054 1.34 2.17 3.32 3.6 5.855l.436.772c1.181 2.095 2.115 3.75 2.605 5.077c.5 1.358.62 2.59-.138 3.677c-.735 1.055-1.962 1.486-3.51 1.69c-1.541.203-3.615.203-6.274.203h-.85c-2.66 0-4.733 0-6.274-.203c-1.548-.204-2.775-.635-3.51-1.69c-.758-1.087-.639-2.32-.138-3.677c.49-1.328 1.424-2.982 2.605-5.077l.436-.772c1.429-2.535 2.546-4.516 3.6-5.855m1.179.928C8.499 6.641 7.437 8.52 5.965 11.13l-.364.645c-1.226 2.174-2.097 3.724-2.54 4.925c-.438 1.186-.378 1.814-.04 2.3c.361.516 1.038.87 2.476 1.06c1.432.188 3.406.19 6.14.19h.727c2.733 0 4.707-.002 6.14-.19c1.437-.19 2.114-.544 2.474-1.06c.339-.486.4-1.114-.038-2.3c-.444-1.201-1.315-2.751-2.541-4.925l-.364-.645c-1.472-2.61-2.534-4.489-3.508-5.726C13.562 4.18 12.813 3.75 12 3.75s-1.562.429-2.527 1.654" clip-rule="evenodd"/></g></svg>
+          <span class="nav-label">Alertes</span>
+          <span class="nav-badge zero" id="nav-alert-count">0</span>
+        </a>
+        <a href="pages/batiments.html" class="nav-link active" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path d="M15.75 10a.75.75 0 0 1-.75.75h-1a.75.75 0 0 1 0-1.5h1a.75.75 0 0 1 .75.75M15 7.75a.75.75 0 0 0 0-1.5h-1a.75.75 0 0 0 0 1.5zm.75 5.25a.75.75 0 0 1-.75.75h-1a.75.75 0 0 1 0-1.5h1a.75.75 0 0 1 .75.75M10 10.75a.75.75 0 0 0 0-1.5H9a.75.75 0 0 0 0 1.5zM10.75 7a.75.75 0 0 1-.75.75H9a.75.75 0 0 1 0-1.5h1a.75.75 0 0 1 .75.75M10 13.75a.75.75 0 0 0 0-1.5H9a.75.75 0 0 0 0 1.5z"/><path fill-rule="evenodd" d="M8.768 1.25h6.464c.813 0 1.469 0 2 .043c.546.045 1.026.14 1.47.366a3.75 3.75 0 0 1 1.64 1.639c.226.444.32.924.365 1.47c.043.531.043 1.187.043 2V21.25H22a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1 0-1.5h1.25V6.768c0-.813 0-1.469.043-2c.045-.546.14-1.026.366-1.47a3.75 3.75 0 0 1 1.639-1.64c.444-.226.924-.32 1.47-.365c.531-.043 1.187-.043 2-.043m-4.018 20h4V17c0-.966.784-1.75 1.75-1.75h3c.966 0 1.75.784 1.75 1.75v4.25h4V6.8c0-.852 0-1.447-.038-1.91c-.038-.453-.107-.714-.207-.911a2.25 2.25 0 0 0-.983-.984c-.198-.1-.459-.17-.913-.207c-.462-.037-1.057-.038-1.909-.038H8.8c-.852 0-1.447 0-1.91.038c-.453.037-.714.107-.911.207a2.25 2.25 0 0 0-.984.984c-.1.197-.17.458-.207.912c-.037.462-.038 1.057-.038 1.909zm9 0V17a.25.25 0 0 0-.25-.25h-3a.25.25 0 0 0-.25.25v4.25z" clip-rule="evenodd"/></g></svg>
+          <span class="nav-label">Bâtiments</span>
+        </a>
+        <a href="pages/mesures.html" class="nav-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path stroke-miterlimit="10" d="M22 6v2.42C22 10 21 11 19.42 11H16V4.01C16 2.9 16.91 2 18.02 2c1.09.01 2.09.45 2.81 1.17C21.55 3.9 22 4.9 22 6"/><path stroke-miterlimit="10" d="M2 7v14c0 .83.94 1.3 1.6.8l1.71-1.28c.4-.3.96-.26 1.32.1l1.66 1.67c.39.39 1.03.39 1.42 0l1.68-1.68c.35-.35.91-.39 1.3-.09l1.71 1.28c.66.49 1.6.02 1.6-.8V4c0-1.1.9-2 2-2H6C3 2 2 3.79 2 6z"/><path d="M9 13.01h3m-3-4h3M5.996 13h.009m-.009-4h.009"/></g></svg>
+          <span class="nav-label">Mesures</span>
+        </a>
+        <a href="pages/analyses.html" class="nav-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M11.532.761A1.234 1.234 0 0 0 10.25 2v.777C4.94 3.161.75 7.591.75 13c0 5.66 4.59 10.25 10.25 10.25c5.409 0 9.839-4.19 10.223-9.5H22c.682 0 1.27-.56 1.239-1.282C22.967 6.125 17.875 1.033 11.532.76m8.978 11.49h-8.76V2.276c5.34.367 9.607 4.635 9.974 9.974zM10.25 4.282V12.5c0 .69.56 1.25 1.25 1.25h8.218a8.75 8.75 0 1 1-9.468-9.468" clip-rule="evenodd"/></svg>
+          <span class="nav-label">Analyses</span>
+        </a>
+        <a href="pages/rapport.html" class="nav-link">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2m8 0v6h6M8 13h8M8 17h5"/></svg>
+          <span class="nav-label">Rapport</span>
+        </a>
+      </nav>
+
+      <div class="eco-tip">
+        <p class="eco-tip-title">Astuce éco</p>
+        <p>Éteindre les équipements en veille la nuit réduit jusqu'à 10 % la consommation électrique d'un bâtiment.</p>
+      </div>
+
+      <div class="profile">
+        <span class="avatar avatar-lg">F.V</span>
+        <div class="profile-text">
+          <p class="profile-name">Folk Valley</p>
+          <p class="profile-role">Équipe DSI21</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ===== Contenu principal : data-vue désigne le module js/views/ qui affiche la page ===== -->
+    <main class="main" id="contenu" data-vue="batiments">
+      <!-- En-tête de la page : titre, description, état des données et actions -->
+      <header class="topbar reveal" id="apercu">
+        <div class="topbar-title">
+          <span class="page-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path d="M15.75 10a.75.75 0 0 1-.75.75h-1a.75.75 0 0 1 0-1.5h1a.75.75 0 0 1 .75.75M15 7.75a.75.75 0 0 0 0-1.5h-1a.75.75 0 0 0 0 1.5zm.75 5.25a.75.75 0 0 1-.75.75h-1a.75.75 0 0 1 0-1.5h1a.75.75 0 0 1 .75.75M10 10.75a.75.75 0 0 0 0-1.5H9a.75.75 0 0 0 0 1.5zM10.75 7a.75.75 0 0 1-.75.75H9a.75.75 0 0 1 0-1.5h1a.75.75 0 0 1 .75.75M10 13.75a.75.75 0 0 0 0-1.5H9a.75.75 0 0 0 0 1.5z"/><path fill-rule="evenodd" d="M8.768 1.25h6.464c.813 0 1.469 0 2 .043c.546.045 1.026.14 1.47.366a3.75 3.75 0 0 1 1.64 1.639c.226.444.32.924.365 1.47c.043.531.043 1.187.043 2V21.25H22a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1 0-1.5h1.25V6.768c0-.813 0-1.469.043-2c.045-.546.14-1.026.366-1.47a3.75 3.75 0 0 1 1.639-1.64c.444-.226.924-.32 1.47-.365c.531-.043 1.187-.043 2-.043m-4.018 20h4V17c0-.966.784-1.75 1.75-1.75h3c.966 0 1.75.784 1.75 1.75v4.25h4V6.8c0-.852 0-1.447-.038-1.91c-.038-.453-.107-.714-.207-.911a2.25 2.25 0 0 0-.983-.984c-.198-.1-.459-.17-.913-.207c-.462-.037-1.057-.038-1.909-.038H8.8c-.852 0-1.447 0-1.91.038c-.453.037-.714.107-.911.207a2.25 2.25 0 0 0-.984.984c-.1.197-.17.458-.207.912c-.037.462-.038 1.057-.038 1.909zm9 0V17a.25.25 0 0 0-.25-.25h-3a.25.25 0 0 0-.25.25v4.25z" clip-rule="evenodd"/></g></svg></span>
+          <div class="page-heading">
+            <p class="eyebrow">Campus</p>
+            <h1>Bâtiments</h1>
+            <p class="page-desc">L'état de chaque bâtiment, ressource par ressource, et ses moments sensibles.</p>
+            <div class="data-status" id="data-status" aria-live="polite">Chargement des données…</div>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span class="date-chip" id="today"></span>
+          <button class="icon-btn" id="btn-reload" title="Recharger les données" aria-label="Recharger les données">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="m11.333 17l3 3l-3 3"/><path d="M6.207 6.007A8.3 8.3 0 0 0 3.667 12a8.335 8.335 0 0 0 10.626 8.013M12.667 7l-3-3l3-3"/><path d="M17.793 17.992a8.335 8.335 0 0 0-8.02-14.024"/></g></svg>
+          </button>
+          <button class="live-btn" id="btn-live" type="button" aria-pressed="false" title="Fond animé et effet verre">
+            <span class="live-dot" aria-hidden="true"></span>Live
+          </button>
+          <button class="icon-btn" id="btn-theme" title="Changer de thème" aria-label="Changer de thème">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M11.017 2.802a9.25 9.25 0 1 0 10.181 10.181A7.25 7.25 0 1 1 11.017 2.802M1.25 12C1.25 6.063 6.063 1.25 12 1.25c.717 0 1.075.571 1.137 1.026c.059.438-.103.995-.606 1.299a5.75 5.75 0 1 0 7.894 7.894c.304-.503.861-.665 1.299-.606c.455.062 1.026.42 1.026 1.137c0 5.937-4.813 10.75-10.75 10.75S1.25 17.937 1.25 12" clip-rule="evenodd"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Message d'erreur (fichier introuvable, ouverture en file://, ...) -->
+      <div class="error-box" id="error-box" hidden></div>
+
+      <!-- Cartes des bâtiments -->
+      <section class="reveal" aria-labelledby="titre-batiments">
+        <div class="section-head">
+          <h2 id="titre-batiments">Bâtiments</h2>
+          <p class="card-sub">Dernière mesure de chaque ressource, par rapport à son seuil</p>
+        </div>
+        <div class="building-grid stagger" id="building-grid"></div>
+      </section>
+
+
+      <!-- Carte de chaleur bâtiment × jour -->
+      <section class="card reveal" aria-labelledby="titre-hm">
+        <header class="card-head">
+          <div>
+            <h2 id="titre-hm">Carte de chaleur</h2>
+            <p class="card-sub">Charge de chaque bâtiment, jour par jour (valeur / seuil), pour une ressource à la fois</p>
+          </div>
+          <div class="seg" role="group" aria-label="Ressource de la carte de chaleur" id="heatmap-seg">
+            <button type="button" data-res="electricite" class="active">Élec.</button>
+            <button type="button" data-res="eau">Eau</button>
+            <button type="button" data-res="chauffage">Chauf.</button>
+          </div>
+        </header>
+        <div class="heatmap-wrap" id="heatmap"></div>
+        <ul class="hm-legend" aria-label="Légende">
+          <li><span class="hm-cell hm-good"></span>sous 90 %</li>
+          <li><span class="hm-cell hm-near"></span>90 à 100 %</li>
+          <li><span class="hm-cell hm-over"></span>100 à 120 %</li>
+          <li><span class="hm-cell hm-crit"></span>plus de 120 %</li>
+          <li><span class="hm-cell hm-none"></span>pas de mesure</li>
+        </ul>
+      </section>
+
+      <footer class="footer">
+        EcoCampus · Module Web
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

@@ -1,0 +1,1122 @@
+[
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2025-08-18",
+    "valeur": 114.7,
+    "moyenne_mobile": 114.7,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2025-08-25",
+    "valeur": 119.2,
+    "moyenne_mobile": 116.9,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2025-09-15",
+    "valeur": 167.5,
+    "moyenne_mobile": 133.8,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2025-09-22",
+    "valeur": 158.6,
+    "moyenne_mobile": 148.4,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2026-08-17",
+    "valeur": 102.3,
+    "moyenne_mobile": 142.8,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2026-08-24",
+    "valeur": 108.4,
+    "moyenne_mobile": 123.1,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2026-09-20",
+    "valeur": 161.5,
+    "moyenne_mobile": 124.1,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2026-09-23",
+    "valeur": 125.1,
+    "moyenne_mobile": 131.7,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2026-09-26",
+    "valeur": 134.0,
+    "moyenne_mobile": 140.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "electricite",
+    "date": "2026-09-29",
+    "valeur": 129.1,
+    "moyenne_mobile": 129.4,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "date": "2025-08-18",
+    "valeur": 39.5,
+    "moyenne_mobile": 39.5,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "date": "2025-08-25",
+    "valeur": 41.2,
+    "moyenne_mobile": 40.3,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "date": "2025-09-15",
+    "valeur": 50.3,
+    "moyenne_mobile": 43.7,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "date": "2025-09-22",
+    "valeur": 47.1,
+    "moyenne_mobile": 46.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "date": "2026-08-17",
+    "valeur": 34.6,
+    "moyenne_mobile": 44.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "date": "2026-08-24",
+    "valeur": 36.7,
+    "moyenne_mobile": 39.5,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "date": "2026-09-20",
+    "valeur": 42.7,
+    "moyenne_mobile": 38.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "date": "2026-09-26",
+    "valeur": 44.2,
+    "moyenne_mobile": 41.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "eau",
+    "date": "2026-09-29",
+    "valeur": 45.8,
+    "moyenne_mobile": 44.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "date": "2025-08-18",
+    "valeur": 25.5,
+    "moyenne_mobile": 25.5,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "date": "2025-08-25",
+    "valeur": 21.0,
+    "moyenne_mobile": 23.2,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "date": "2025-09-15",
+    "valeur": 96.4,
+    "moyenne_mobile": 47.6,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "date": "2025-09-22",
+    "valeur": 92.0,
+    "moyenne_mobile": 69.8,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "date": "2026-08-17",
+    "valeur": 22.0,
+    "moyenne_mobile": 70.1,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "date": "2026-08-24",
+    "valeur": 11.2,
+    "moyenne_mobile": 41.7,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "date": "2026-09-20",
+    "valeur": 53.8,
+    "moyenne_mobile": 29.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "date": "2026-09-26",
+    "valeur": 55.3,
+    "moyenne_mobile": 40.1,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bibliotheque",
+    "ressource": "chauffage",
+    "date": "2026-09-29",
+    "valeur": 57.3,
+    "moyenne_mobile": 55.5,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2025-08-18",
+    "valeur": 89.0,
+    "moyenne_mobile": 89.0,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2025-08-25",
+    "valeur": 91.7,
+    "moyenne_mobile": 90.3,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2025-09-15",
+    "valeur": 104.1,
+    "moyenne_mobile": 94.9,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2025-09-22",
+    "valeur": 100.3,
+    "moyenne_mobile": 98.7,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2026-08-17",
+    "valeur": 93.3,
+    "moyenne_mobile": 99.2,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2026-08-24",
+    "valeur": 96.9,
+    "moyenne_mobile": 96.8,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2026-09-20",
+    "valeur": 100.7,
+    "moyenne_mobile": 97.0,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2026-09-23",
+    "valeur": 133.3,
+    "moyenne_mobile": 110.3,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2026-09-26",
+    "valeur": 125.7,
+    "moyenne_mobile": 119.9,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "electricite",
+    "date": "2026-09-29",
+    "valeur": 129.7,
+    "moyenne_mobile": 129.6,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "date": "2025-08-18",
+    "valeur": 53.2,
+    "moyenne_mobile": 53.2,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "date": "2025-08-25",
+    "valeur": 55.1,
+    "moyenne_mobile": 54.2,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "date": "2025-09-15",
+    "valeur": 64.4,
+    "moyenne_mobile": 57.6,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "date": "2025-09-22",
+    "valeur": 60.3,
+    "moyenne_mobile": 59.9,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "date": "2026-08-17",
+    "valeur": 47.0,
+    "moyenne_mobile": 57.2,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "date": "2026-08-24",
+    "valeur": 49.0,
+    "moyenne_mobile": 52.1,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "date": "2026-09-20",
+    "valeur": 54.9,
+    "moyenne_mobile": 50.3,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "date": "2026-09-26",
+    "valeur": 56.2,
+    "moyenne_mobile": 53.4,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "eau",
+    "date": "2026-09-29",
+    "valeur": 54.7,
+    "moyenne_mobile": 55.3,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "date": "2025-08-18",
+    "valeur": 26.8,
+    "moyenne_mobile": 26.8,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "date": "2025-08-25",
+    "valeur": 25.1,
+    "moyenne_mobile": 26.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "date": "2025-09-15",
+    "valeur": 118.5,
+    "moyenne_mobile": 56.8,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "date": "2025-09-22",
+    "valeur": 112.3,
+    "moyenne_mobile": 85.3,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "date": "2026-08-17",
+    "valeur": 30.4,
+    "moyenne_mobile": 87.1,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "date": "2026-08-24",
+    "valeur": 17.0,
+    "moyenne_mobile": 53.2,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "date": "2026-09-21",
+    "valeur": 79.2,
+    "moyenne_mobile": 42.2,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "date": "2026-09-26",
+    "valeur": 75.7,
+    "moyenne_mobile": 57.3,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Bloc_A",
+    "ressource": "chauffage",
+    "date": "2026-09-29",
+    "valeur": 72.8,
+    "moyenne_mobile": 75.9,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2025-08-18",
+    "valeur": 192.9,
+    "moyenne_mobile": 192.9,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2025-08-25",
+    "valeur": 197.6,
+    "moyenne_mobile": 195.2,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2025-09-15",
+    "valeur": 227.4,
+    "moyenne_mobile": 206.0,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2025-09-22",
+    "valeur": 217.6,
+    "moyenne_mobile": 214.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2026-08-17",
+    "valeur": 175.1,
+    "moyenne_mobile": 206.7,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2026-08-24",
+    "valeur": 182.1,
+    "moyenne_mobile": 191.6,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2026-09-21",
+    "valeur": 223.3,
+    "moyenne_mobile": 193.5,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2026-09-23",
+    "valeur": 185.5,
+    "moyenne_mobile": 197.0,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2026-09-26",
+    "valeur": 193.3,
+    "moyenne_mobile": 200.7,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "electricite",
+    "date": "2026-09-29",
+    "valeur": 200.2,
+    "moyenne_mobile": 193.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "date": "2025-08-18",
+    "valeur": 66.1,
+    "moyenne_mobile": 66.1,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "date": "2025-08-25",
+    "valeur": 68.2,
+    "moyenne_mobile": 67.1,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "date": "2025-09-15",
+    "valeur": 71.2,
+    "moyenne_mobile": 68.5,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "date": "2025-09-22",
+    "valeur": 75.4,
+    "moyenne_mobile": 71.6,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "date": "2026-08-17",
+    "valeur": 77.5,
+    "moyenne_mobile": 74.7,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "date": "2026-08-24",
+    "valeur": 81.6,
+    "moyenne_mobile": 78.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "date": "2026-09-21",
+    "valeur": 88.2,
+    "moyenne_mobile": 82.4,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "date": "2026-09-26",
+    "valeur": 91.3,
+    "moyenne_mobile": 87.0,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "eau",
+    "date": "2026-09-29",
+    "valeur": 94.5,
+    "moyenne_mobile": 91.3,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "date": "2025-08-18",
+    "valeur": 29.4,
+    "moyenne_mobile": 29.4,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "date": "2025-08-25",
+    "valeur": 31.0,
+    "moyenne_mobile": 30.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "date": "2025-09-15",
+    "valeur": 104.0,
+    "moyenne_mobile": 54.8,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "date": "2025-09-22",
+    "valeur": 99.6,
+    "moyenne_mobile": 78.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "date": "2026-08-17",
+    "valeur": 25.0,
+    "moyenne_mobile": 76.2,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "date": "2026-08-24",
+    "valeur": 16.3,
+    "moyenne_mobile": 47.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "date": "2026-09-21",
+    "valeur": 57.8,
+    "moyenne_mobile": 33.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "date": "2026-09-26",
+    "valeur": 59.7,
+    "moyenne_mobile": 44.6,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Laboratoire",
+    "ressource": "chauffage",
+    "date": "2026-09-29",
+    "valeur": 61.7,
+    "moyenne_mobile": 59.7,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "date": "2025-08-18",
+    "valeur": 137.3,
+    "moyenne_mobile": 137.3,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "date": "2025-08-25",
+    "valeur": 141.8,
+    "moyenne_mobile": 139.6,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "date": "2025-09-15",
+    "valeur": 164.5,
+    "moyenne_mobile": 147.9,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "date": "2025-09-22",
+    "valeur": 157.3,
+    "moyenne_mobile": 154.5,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "date": "2026-08-17",
+    "valeur": 125.1,
+    "moyenne_mobile": 149.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "date": "2026-08-24",
+    "valeur": 132.0,
+    "moyenne_mobile": 138.1,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "date": "2026-09-21",
+    "valeur": 148.4,
+    "moyenne_mobile": 135.2,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "date": "2026-09-26",
+    "valeur": 144.7,
+    "moyenne_mobile": 141.7,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "electricite",
+    "date": "2026-09-29",
+    "valeur": 138.9,
+    "moyenne_mobile": 144.0,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2025-08-18",
+    "valeur": 107.8,
+    "moyenne_mobile": 107.8,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2025-08-25",
+    "valeur": 110.5,
+    "moyenne_mobile": 109.2,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2025-09-15",
+    "valeur": 117.1,
+    "moyenne_mobile": 111.8,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2025-09-22",
+    "valeur": 113.9,
+    "moyenne_mobile": 113.8,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2026-08-17",
+    "valeur": 97.8,
+    "moyenne_mobile": 109.6,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2026-08-24",
+    "valeur": 103.2,
+    "moyenne_mobile": 105.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2026-09-22",
+    "valeur": 120.3,
+    "moyenne_mobile": 107.1,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2026-09-23",
+    "valeur": 103.7,
+    "moyenne_mobile": 109.1,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2026-09-26",
+    "valeur": 101.5,
+    "moyenne_mobile": 108.5,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "eau",
+    "date": "2026-09-29",
+    "valeur": 99.9,
+    "moyenne_mobile": 101.7,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "date": "2025-08-18",
+    "valeur": 40.2,
+    "moyenne_mobile": 40.2,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "date": "2025-08-25",
+    "valeur": 36.8,
+    "moyenne_mobile": 38.5,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "date": "2025-09-15",
+    "valeur": 168.5,
+    "moyenne_mobile": 81.8,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "date": "2025-09-22",
+    "valeur": 158.9,
+    "moyenne_mobile": 121.4,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "date": "2026-08-17",
+    "valeur": 35.6,
+    "moyenne_mobile": 121.0,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "date": "2026-08-24",
+    "valeur": 19.0,
+    "moyenne_mobile": 71.2,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "date": "2026-09-22",
+    "valeur": 97.3,
+    "moyenne_mobile": 50.6,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "date": "2026-09-26",
+    "valeur": 92.6,
+    "moyenne_mobile": 69.6,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Residence",
+    "ressource": "chauffage",
+    "date": "2026-09-29",
+    "valeur": 89.7,
+    "moyenne_mobile": 93.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2025-08-18",
+    "valeur": 66.0,
+    "moyenne_mobile": 66.0,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2025-08-25",
+    "valeur": 67.8,
+    "moyenne_mobile": 66.9,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2025-09-15",
+    "valeur": 89.7,
+    "moyenne_mobile": 74.5,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2025-09-22",
+    "valeur": 86.1,
+    "moyenne_mobile": 81.2,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2026-08-17",
+    "valeur": 58.7,
+    "moyenne_mobile": 78.2,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2026-08-24",
+    "valeur": 62.4,
+    "moyenne_mobile": 69.1,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2026-09-22",
+    "valeur": 64.1,
+    "moyenne_mobile": 61.7,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2026-09-23",
+    "valeur": 97.8,
+    "moyenne_mobile": 74.8,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2026-09-26",
+    "valeur": 83.2,
+    "moyenne_mobile": 81.7,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "electricite",
+    "date": "2026-09-29",
+    "valeur": 78.7,
+    "moyenne_mobile": 86.6,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "date": "2025-08-18",
+    "valeur": 23.1,
+    "moyenne_mobile": 23.1,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "date": "2025-08-25",
+    "valeur": 23.9,
+    "moyenne_mobile": 23.5,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "date": "2025-09-15",
+    "valeur": 29.9,
+    "moyenne_mobile": 25.6,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "date": "2025-09-22",
+    "valeur": 27.0,
+    "moyenne_mobile": 26.9,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "date": "2026-08-17",
+    "valeur": 19.3,
+    "moyenne_mobile": 25.4,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "date": "2026-08-24",
+    "valeur": 20.0,
+    "moyenne_mobile": 22.1,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "date": "2026-09-22",
+    "valeur": 24.4,
+    "moyenne_mobile": 21.2,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "date": "2026-09-26",
+    "valeur": 23.7,
+    "moyenne_mobile": 22.7,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "eau",
+    "date": "2026-09-29",
+    "valeur": 22.9,
+    "moyenne_mobile": 23.7,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "date": "2025-08-18",
+    "valeur": 15.2,
+    "moyenne_mobile": 15.2,
+    "tendance": "stable"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "date": "2025-08-25",
+    "valeur": 16.8,
+    "moyenne_mobile": 16.0,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "date": "2025-09-15",
+    "valeur": 61.0,
+    "moyenne_mobile": 31.0,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "date": "2025-09-22",
+    "valeur": 58.6,
+    "moyenne_mobile": 45.5,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "date": "2026-08-17",
+    "valeur": 12.5,
+    "moyenne_mobile": 44.0,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "date": "2026-08-24",
+    "valeur": 8.5,
+    "moyenne_mobile": 26.5,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "date": "2026-09-22",
+    "valeur": 33.4,
+    "moyenne_mobile": 18.1,
+    "tendance": "baisse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "date": "2026-09-26",
+    "valeur": 35.0,
+    "moyenne_mobile": 25.6,
+    "tendance": "hausse"
+  },
+  {
+    "batiment": "Administration",
+    "ressource": "chauffage",
+    "date": "2026-09-29",
+    "valeur": 36.5,
+    "moyenne_mobile": 35.0,
+    "tendance": "hausse"
+  }
+]
