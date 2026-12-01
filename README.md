@@ -4,6 +4,40 @@
 Suivi de la consommation (électricité, eau, chauffage) des bâtiments du campus :
 un **module C** traite les mesures et génère des fichiers JSON, un **module Web** les affiche dans un site de sept pages.
 
+**Site en ligne (GitHub Pages) :** https://mohamedaminebenmasseoud.github.io/EcoCampus/
+
+## Aperçus de l'interface
+
+| Tableau de bord (Clair) | Tableau de bord (Sombre + Mode Live) |
+|---|---|
+| ![Tableau de bord clair](portfolio-screenshots/01-dashboard-light.png) | ![Tableau de bord sombre live](portfolio-screenshots/04-dashboard-dark-live.png) |
+
+| Consommation | Bâtiments & Carte de chaleur |
+|---|---|
+| ![Consommation](portfolio-screenshots/06-consommation.png) | ![Bâtiments et carte de chaleur](portfolio-screenshots/09-batiments-heatmap-full.png) |
+
+| Analyses & Projection | Alertes |
+|---|---|
+| ![Analyses et projection](portfolio-screenshots/11-analyses-full.png) | ![Alertes](portfolio-screenshots/12-alertes.png) |
+
+| Mesures | Rapport PDF |
+|---|---|
+| ![Mesures](portfolio-screenshots/13-mesures.png) | ![Rapport PDF](portfolio-screenshots/14-rapport.png) |
+
+<details>
+<summary>Voir toutes les captures (vue complète, thème sombre, vue bâtiments et mobile)</summary>
+
+| Vue | Aperçu |
+|---|---|
+| Tableau de bord — Page complète | ![Tableau de bord complet](portfolio-screenshots/02-dashboard-full.png) |
+| Tableau de bord — Thème sombre | ![Tableau de bord sombre](portfolio-screenshots/03-dashboard-dark.png) |
+| Tableau de bord — Mobile (390×844) | ![Tableau de bord mobile](portfolio-screenshots/05-dashboard-mobile.png) |
+| Consommation — Page complète | ![Consommation complète](portfolio-screenshots/07-consommation-full.png) |
+| Bâtiments — Cartes | ![Bâtiments](portfolio-screenshots/08-batiments.png) |
+| Analyses — Comparaison de périodes | ![Analyses](portfolio-screenshots/10-analyses.png) |
+
+</details>
+
 ## Arborescence
 ```
 EcoCampus_FolkValley/
